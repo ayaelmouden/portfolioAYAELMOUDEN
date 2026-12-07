@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aya Elmouden — Développeuse Full Stack Junior</title>
+  <meta name="description" content="Portfolio professionnel d'Aya Elmouden, Développeuse Full Stack Junior basée à Tanger, Maroc. Développement web, applications Full Stack et solutions digitales." />
+  <meta name="theme-color" content="#07060b" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="is-loading">
+
+  <!-- INTRO -->
+  <div id="intro-overlay" class="intro-overlay" aria-hidden="true">
+    <div class="intro-curtain intro-curtain--top"></div>
+    <div class="intro-curtain intro-curtain--bottom"></div>
+    <canvas id="intro-canvas" class="intro-canvas"></canvas>
+    <div class="intro-vignette"></div>
+
+    <div class="intro-content">
+      <div class="intro-logo">
+        <svg class="intro-monogram" viewBox="0 0 64 64" width="56" height="56" fill="none">
+          <rect x="6" y="6" width="52" height="52" rx="14" stroke="url(#introGrad)" stroke-width="2" />
+          <path d="M22 24L15 32L22 40" stroke="#f6f4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M42 24L49 32L42 40" stroke="#f6f4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M35 20L29 44" stroke="url(#introGrad)" stroke-width="2.5" stroke-linecap="round" />
+          <defs>
+            <linearGradient id="introGrad" x1="6" y1="6" x2="58" y2="58">
+              <stop stop-color="#a78bfa" />
+              <stop offset="1" stop-color="#fb7185" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="intro-meta">
+        <span class="intro-label" id="intro-brand">AYA.ELMOUDEN</span>
+        <span class="intro-dot">•</span>
+        <span class="intro-role">FULL STACK DEVELOPER</span>
+      </div>
+
+      <div class="intro-progress-wrap">
+        <div class="intro-progress-track">
+          <div class="intro-progress-bar" id="intro-progress-bar"></div>
+        </div>
+        <span class="intro-percent" id="intro-percent">00%</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" aria-label="Retour à l'accueil">
+        <span class="brand-mark">
+          <span class="brand-bracket">&lt;/&gt;</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link active">Accueil</a>
+        <a href="#apropos" class="nav-link">À propos</a>
+        <a href="#competences" class="nav-link">Stack</a>
+        <a href="#projets" class="nav-link">Projets</a>
+        <a href="#parcours" class="nav-link">Parcours</a>
+        <a href="#experience" class="nav-link">Expériences</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-sm btn-outline">
+          <span>Me contacter</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Navigation mobile">
+      <a href="#accueil" class="mobile-link">01. Accueil</a>
+      <a href="#apropos" class="mobile-link">02. À propos</a>
+      <a href="#competences" class="mobile-link">03. Stack Technique</a>
+      <a href="#projets" class="mobile-link">04. Projets</a>
+      <a href="#parcours" class="mobile-link">05. Parcours</a>
+      <a href="#experience" class="mobile-link">06. Expériences</a>
+      <a href="#contact" class="mobile-link mobile-link--cta">07. Me contacter →</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section id="accueil" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="hero-canvas"></canvas>
+        <div class="aurora aurora--one"></div>
+        <div class="aurora aurora--two"></div>
+        <div class="aurora aurora--three"></div>
+        <div class="hero-grid-vignette"></div>
+        <div class="film-grain"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-top-row reveal-hero" style="--d: 0ms">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-bind="availability">À la recherche d'une opportunité professionnelle</span>
+          </div>
+          <div class="hero-coords">
+            <span class="mono-tag" data-bind="locationTag">TANGER, MAROC • FULL STACK</span>
+          </div>
+        </div>
+
+        <div class="hero-main">
+          <p class="hero-kicker reveal-hero" style="--d: 70ms">
+            Bonjour, je suis <strong data-bind="fullName">Aya Elmouden</strong> — Développeuse Full Stack Junior
+          </p>
+
+          <h1 class="hero-title reveal-hero" style="--d: 140ms">
+            Donner vie aux idées,<br />
+            créer des expériences <span class="serif-italic">digitales</span><br />
+            <span class="text-gradient">qui font la différence.</span>
+          </h1>
+
+          <p class="hero-subtitle reveal-hero" style="--d: 210ms" data-bind="heroBio">
+            Je suis une développeuse Full Stack Junior passionnée par la création d'applications web modernes. J'aime concevoir des interfaces intuitives et développer des solutions fonctionnelles en combinant technologies Frontend et Backend.
+          </p>
+
+          <div class="hero-cta-group reveal-hero" style="--d: 280ms">
+            <a href="#projets" class="btn btn-primary magnetic">
+              <span>Découvrir mes projets</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <a href="#contact" class="btn btn-glass magnetic">
+              <span>Me contacter</span>
+            </a>
+
+            <button class="btn-copy-email" id="copy-email-hero" type="button" title="Copier l'adresse email">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+              </svg>
+              <span data-bind="email">aya.elmouden99@gmail.com</span>
+            </button>
+
+            <!-- CV : ajouter le fichier dans assets/cv/ -->
+            <a href="assets/cv/CV_AYA_ELMOUDEN_Tan.pdf" class="btn btn-glass magnetic" download>
+              Télécharger mon CV
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-footer reveal-hero" style="--d: 350ms">
+          <div class="hero-tech-strip">
+            <span class="strip-label">Technologies :</span>
+            <div class="strip-items">
+              <span>HTML / CSS</span>
+              <span>JavaScript</span>
+              <span>React.js</span>
+              <span>PHP / Laravel</span>
+              <span>MySQL</span>
+            </div>
+          </div>
+
+          <div class="hero-meta-right">
+            <div class="hero-socials" id="hero-socials"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / À PROPOS</span>
+          <h2 class="section-title">
+            Développer avec passion et <span class="serif-italic">créativité</span>.
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-text" data-bind="aboutLead">
+              Je suis Aya Elmouden, Développeuse Full Stack Junior basée à Tanger, Maroc. Passionnée par le développement web, j'aime transformer des idées en applications modernes, utiles et accessibles.
+            </p>
+
+            <p class="body-text" data-bind="aboutBody">
+              Grâce à ma formation en Développement Digital option Full Stack, j'ai acquis des compétences en développement Frontend et Backend. Je travaille avec HTML, CSS, JavaScript, React, PHP, Laravel et les bases de données MySQL et MongoDB. Curieuse et motivée, je cherche continuellement à apprendre et à améliorer mes compétences à travers des projets concrets.
+            </p>
+
+            <div class="metrics-row" id="metrics-row"></div>
+          </div>
+
+          <!-- CODE CARD -->
+          <div class="code-card reveal">
+            <div class="code-card-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">aya.profile.js</span>
+              <span class="code-badge">JavaScript</span>
+            </div>
+
+            <pre class="code-body"><code><span class="tok-kw">const</span> <span class="tok-var">developer</span> = {
+  <span class="tok-prop">name</span>: <span class="tok-str">"Aya Elmouden"</span>,
+  <span class="tok-prop">role</span>: <span class="tok-str">"Full Stack Developer Junior"</span>,
+  <span class="tok-prop">location</span>: <span class="tok-str">"Tanger, Maroc"</span>,
+
+  <span class="tok-prop">frontend</span>: [
+    <span class="tok-str">"HTML"</span>,
+    <span class="tok-str">"CSS"</span>,
+    <span class="tok-str">"JavaScript"</span>,
+    <span class="tok-str">"React"</span>
+  ],
+
+  <span class="tok-prop">backend</span>: [
+    <span class="tok-str">"PHP"</span>,
+    <span class="tok-str">"Laravel"</span>,
+    <span class="tok-str">"Node.js"</span>
+  ],
+
+  <span class="tok-prop">database</span>: [
+    <span class="tok-str">"MySQL"</span>,
+    <span class="tok-str">"MongoDB"</span>
+  ],
+
+  <span class="tok-prop">mindset</span>: <span class="tok-str">"Always learning"</span>,
+  <span class="tok-prop">available</span>: <span class="tok-bool">true</span>
+};</code></pre>
+
+            <div class="code-card-footer">
+              <span class="status-ok">● Ready to build new projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="competences" class="section section--tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / STACK TECHNIQUE</span>
+          <h2 class="section-title">
+            Mes compétences du <span class="serif-italic">Frontend</span> au <span class="serif-italic">Backend</span>.
+          </h2>
+          <p class="section-desc">
+            Les technologies que j'utilise pour concevoir des interfaces modernes, développer des applications web et gérer les données.
+          </p>
+        </div>
+
+        <div class="stack-bento" id="stack-bento"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projets" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-eyebrow">03 / RÉALISATIONS</span>
+            <h2 class="section-title">
+              Mes projets <span class="serif-italic">sélectionnés</span>.
+            </h2>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filtrer les projets">
+            <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">Tous</button>
+            <button class="filter-pill" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+            <button class="filter-pill" data-filter="saas" role="tab" aria-selected="false">Applications</button>
+            <button class="filter-pill" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- PARCOURS ACADÉMIQUE -->
+    <section id="parcours" class="section section--tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / PARCOURS</span>
+          <h2 class="section-title">
+            Mon parcours <span class="serif-italic">académique</span>.
+          </h2>
+        </div>
+
+        <div class="timeline" id="academic-timeline"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / EXPÉRIENCES</span>
+          <h2 class="section-title">
+            Mes expériences <span class="serif-italic">professionnelles</span>.
+          </h2>
+        </div>
+
+        <div class="timeline" id="experience-timeline"></div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="section section--tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / LANGUES</span>
+          <h2 class="section-title">
+            Communication &amp; <span class="serif-italic">ouverture</span>.
+          </h2>
+        </div>
+
+        <div class="stack-bento">
+          <div class="stack-card">
+            <h3>Arabe</h3>
+            <p>Langue maternelle</p>
+          </div>
+
+          <div class="stack-card">
+            <h3>Français</h3>
+            <p>Bon niveau</p>
+          </div>
+
+          <div class="stack-card">
+            <h3>Anglais</h3>
+            <p>Niveau intermédiaire</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT : sans formulaire -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-eyebrow">07 / CONTACT</span>
+
+            <h2 class="contact-title">
+              Un projet ou une opportunité ?<br />
+              <span class="serif-italic">Échangeons ensemble.</span>
+            </h2>
+
+            <p class="contact-desc">
+              Je suis ouverte aux opportunités professionnelles, aux stages
+              et aux collaborations dans le domaine du développement web Full Stack.
+              N'hésitez pas à me contacter directement par email.
+            </p>
+
+            <div class="contact-direct">
+              <div class="contact-item">
+                <span class="contact-label">Email direct</span>
+                <button class="contact-value-btn" id="copy-email-contact" type="button">
+                  <span data-bind="email">aya.elmouden99@gmail.com</span>
+                  <span class="copy-hint">Copier</span>
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Localisation</span>
+                <span class="contact-value" data-bind="workMode">
+                  Tanger, Maroc — Disponible pour des opportunités
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-socials" id="contact-socials"></div>
+          </div>
+
+          <!-- CONTACT DIRECT : bouton email, aucun champ à remplir -->
+          <div class="contact-form contact-direct-card">
+            <div class="form-field">
+              <span class="contact-label">Restons en contact</span>
+              <h3>Parlons de votre projet.</h3>
+              <p class="form-note">
+                Pour toute opportunité professionnelle, demande d'information
+                ou collaboration, contactez-moi directement par email.
+              </p>
+            </div>
+
+            <a
+               href="https://mail.google.com/mail/?view=cm&fs=1&to=aya.elmouden99%40gmail.com&su=Contact%20depuis%20mon%20portfolio"
+               class="btn btn-primary btn-full"
+               target="_blank"
+               rel="noopener noreferrer"
+            >
+              <span>Envoyer un email</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © <span id="current-year">2026</span>
+        <span data-bind="fullName">Aya Elmouden</span>
+        — Conçu &amp; développé avec précision.
+      </p>
+
+      <a href="#accueil" class="back-to-top">
+        <span>Haut de page</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="Fermer la fenêtre">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- SCRIPTS -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/hero-bg.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
